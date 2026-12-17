@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "My Downloader",
+  "version": "1.0",
+  "permissions": ["contextMenus", "activeTab"],
+  "host_permissions": ["http://127.0.0.1/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Download this page" },
+  "content_scripts": [{
+    "matches": ["*://*.youtube.com/*", "*://*.facebook.com/*", "*://*.instagram.com/*"],
+    "js": ["content.js"]
+  }]
+}

@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+build/
+dist/
+Output/
+test_photos/
+*.spec
+*.zip
+cookies.txt

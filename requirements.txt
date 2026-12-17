@@ -1,0 +1,4 @@
+yt-dlp[default]
+PySide6
+gallery-dl
+pyinstaller
